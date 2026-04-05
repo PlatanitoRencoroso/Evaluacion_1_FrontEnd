@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huellitas de Amor | Refugio de Perros</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Variables y Estilos Globales */
+        :root {
+            --primary-color: #ff7e5f;
+            --secondary-color: #feb47b;
+            --dark-color: #2d3436;
+            --light-color: #f9f9f9;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-color);
+            background-color: var(--light-color);
+        }
+
+        /* Navegación */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 10%;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 2rem;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--dark-color);
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1548199973-03cce0bbc87b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary-color);
+            color: white;
+            padding: 0.8rem 2rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .btn:hover {
+            background: var(--secondary-color);
+            transform: translateY(-3px);
+        }
+
+        /* Secciones Comunes */
+        section {
+            padding: 80px 10%;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            width: 80px;
+            height: 4px;
+            background: var(--primary-color);
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Grid de Adopción */
+        .dog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .dog-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .dog-card:hover {
+            transform: scale(1.03);
+        }
+
+        .dog-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .dog-info {
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        /* Contacto */
+        .contact-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: inherit;
+        }
+
+        footer {
+            background: var(--dark-color);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        /* Responsivo */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            nav ul { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">🐾 Huellitas de Amor</div>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#adopcion">Adopción</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="inicio">
+        <h1>Cada patita merece un hogar</h1>
+        <p style="font-size: 1.2rem; margin-bottom: 2rem;">Ayúdanos a cambiar vidas, un ladrido a la vez.</p>
+        <a href="#adopcion" class="btn">Conocer amigos</a>
+    </header>
+
+    <section id="sobre-nosotros">
+        <h2>Nuestra Misión</h2>
+        <p style="max-width: 800px; margin: 0 auto; text-align: center;">
+            Somos una organización sin fines de lucro dedicada al rescate, rehabilitación y reubicación de perros en situación de calle. Creemos que no hay perro "malo", solo amigos esperando una segunda oportunidad.
+        </p>
+    </section>
+
+    <section id="adopcion" style="background: #f0f0f0;">
+        <h2>En Adopción</h2>
+        <div class="dog-grid">
+            <div class="dog-card">
+                <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=500&q=80" alt="Perro">
+                <div class="dog-info">
+                    <h3>Max</h3>
+                    <p>3 años | Labrador Mix</p>
+                    <p>Energético, ideal para familias con niños.</p>
+                </div>
+            </div>
+            <div class="dog-card">
+                <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=500&q=80" alt="Perro">
+                <div class="dog-info">
+                    <h3>Luna</h3>
+                    <p>1 año | Mestiza</p>
+                    <p>Dulce, tranquila y muy obediente.</p>
+                </div>
+            </div>
+            <div class="dog-card">
+                <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=500&q=80" alt="Perro">
+                <div class="dog-info">
+                    <h3>Toby</h3>
+                    <p>5 años | Senior Beagle</p>
+                    <p>Busca un sofá cómodo y mucho amor.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto">
+        <h2>Contáctanos</h2>
+        <div class="contact-container">
+            <form>
+                <div class="form-group">
+                    <input type="text" placeholder="Tu Nombre completo" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Correo Electrónico" required>
+                </div>
+                <div class="form-group">
+                    <textarea rows="5" placeholder="¿En qué podemos ayudarte? (Adopción, voluntariado, donaciones)"></textarea>
+                </div>
+                <button type="submit" class="btn" style="width: 100%; border: none; cursor: pointer;">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Huellitas de Amor Refugio. Todos los derechos reservados.</p>
+        <p>Hecho con ❤️ para los peluditos.</p>
+    </footer>
+
+</body>
+</html>
